@@ -1,0 +1,222 @@
+{
+  "description": "Synthetic HTML fixtures for offline TrustIngest runs",
+  "domain": "demo.trustingest.test",
+  "fixtures": [
+    {
+      "id": "news_ai_policy",
+      "label": "Municipal AI procurement rules",
+      "category": "news_article",
+      "url": "https://demo.trustingest.test/news/municipal-ai-rules",
+      "file": "html/news_ai_policy.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "news_web_crawlers",
+      "label": "Publisher indexing terms",
+      "category": "news_article",
+      "url": "https://demo.trustingest.test/news/indexing-terms",
+      "file": "html/news_web_crawlers.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "news_federal_rules",
+      "label": "Audit logs for automated decisions",
+      "category": "news_article",
+      "url": "https://demo.trustingest.test/article/northwater-audit-logs",
+      "file": "html/news_federal_rules.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "blog_building_crawlers",
+      "label": "Polite crawler operations",
+      "category": "blog_post",
+      "url": "https://demo.trustingest.test/blog/polite-crawlers",
+      "file": "html/blog_building_crawlers.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "blog_extraction_tips",
+      "label": "Extracting text from template-heavy pages",
+      "category": "blog_post",
+      "url": "https://demo.trustingest.test/blog/template-pages",
+      "file": "html/blog_extraction_tips.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "docs_getting_started",
+      "label": "Getting started",
+      "category": "docs",
+      "url": "https://demo.trustingest.test/docs/getting-started",
+      "file": "html/docs_getting_started.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "wiki_crawler",
+      "label": "Web crawler overview",
+      "category": "wiki",
+      "url": "https://demo.trustingest.test/wiki/crawler",
+      "file": "html/wiki_crawler.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "category_technology",
+      "label": "Category listing",
+      "category": "category",
+      "url": "https://demo.trustingest.test/category/harbors",
+      "file": "html/category_technology.html",
+      "expected": {
+        "pipeline_status": "skipped_not_content",
+        "is_content_page": false,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "search_results",
+      "label": "Search results",
+      "category": "search",
+      "url": "https://demo.trustingest.test/search?q=ferry",
+      "file": "html/search_results.html",
+      "expected": {
+        "pipeline_status": "skipped_not_content",
+        "is_content_page": false,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "tag_machine_learning",
+      "label": "Tag listing",
+      "category": "tag",
+      "url": "https://demo.trustingest.test/tag/freight",
+      "file": "html/tag_machine_learning.html",
+      "expected": {
+        "pipeline_status": "skipped_not_content",
+        "is_content_page": false,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "login_page",
+      "label": "Login page",
+      "category": "login",
+      "url": "https://demo.trustingest.test/login",
+      "file": "html/login_page.html",
+      "expected": {
+        "pipeline_status": "skipped_not_content",
+        "is_content_page": false,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "duplicate_story",
+      "label": "Canonical URL variants",
+      "category": "duplicate",
+      "url": "https://demo.trustingest.test/article/pier-forecast",
+      "urls": [
+        "https://demo.trustingest.test/article/pier-forecast",
+        "https://demo.trustingest.test/article/pier-forecast?utm_source=twitter",
+        "https://demo.trustingest.test/amp/article/pier-forecast"
+      ],
+      "file": "html/duplicate_story.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      },
+      "expected_variants": [
+        {
+          "url": "https://demo.trustingest.test/article/pier-forecast?utm_source=twitter",
+          "pipeline_status": "duplicate",
+          "is_duplicate": true
+        },
+        {
+          "url": "https://demo.trustingest.test/amp/article/pier-forecast",
+          "pipeline_status": "duplicate",
+          "is_duplicate": true
+        }
+      ]
+    },
+    {
+      "id": "blocked_captcha",
+      "label": "Blocked interstitial",
+      "category": "blocked",
+      "url": "https://demo.trustingest.test/article/protected",
+      "file": "html/blocked_captcha.html",
+      "headers": {
+        "cf-ray": "demo-ray-123",
+        "server": "cloudflare"
+      },
+      "expected": {
+        "pipeline_status": "blocked",
+        "is_content_page": false,
+        "is_duplicate": false,
+        "is_blocked": true
+      }
+    },
+    {
+      "id": "messy_sidebar_ads",
+      "label": "Article wrapped in ads and navigation",
+      "category": "messy_html",
+      "url": "https://demo.trustingest.test/news/semiconductor-licensing",
+      "file": "html/messy_sidebar_ads.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    },
+    {
+      "id": "messy_nested_templates",
+      "label": "Article buried in nested templates",
+      "category": "messy_html",
+      "url": "https://demo.trustingest.test/news/ferry-tide-windows",
+      "file": "html/messy_nested_templates.html",
+      "expected": {
+        "pipeline_status": "success",
+        "is_content_page": true,
+        "is_duplicate": false,
+        "is_blocked": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+# Live seed URLs. Public pages grouped like a small crawl:
+# long-form pages, posts, docs, wiki pages, listings, and duplicate links.
+#
+#   python main.py crawl examples/seed_urls.txt
+#
+# Offline validation does not use this file:
+#   python main.py demo
+#
+# Before sending traffic, set TRUSTINGEST_USER_AGENT to a string that identifies
+# this crawler and includes a way to contact you.
+
+# ── Long-form pages ──────────────────────────────────────────────────────────
+https://plato.stanford.edu/entries/artificial-intelligence/
+https://plato.stanford.edu/entries/computing-history/
+https://www.cdc.gov/flu/about/index.html
+https://www.nbcnews.com/world/russia/putin-speech-st-petersburg-forum-ukraine-drones-economy-russia-davos-rcna348452
+https://www.nytimes.com/interactive/2026/06/05/us/elections/los-angeles-mayor-primary-results-precinct-map.html
+https://en.wikipedia.org/wiki/Information_retrieval
+https://en.wikipedia.org/wiki/Natural_language_processing
+https://www.rfc-editor.org/rfc/rfc9110
+
+# ── Blog posts ───────────────────────────────────────────────────────────────
+https://paulgraham.com/greatwork.html
+https://paulgraham.com/read.html
+https://danluu.com/web-bloat/
+https://go.dev/blog/context
+
+# ── Docs and wiki ────────────────────────────────────────────────────────────
+https://docs.python.org/3/tutorial/index.html
+https://wiki.archlinux.org/title/Help:Reading
+https://go.dev/doc/tutorial/getting-started
+https://wiki.gentoo.org/wiki/Handbook:AMD64
+
+# ── Listings (search and category pages) ─────────────────────────────────────
+https://developer.mozilla.org/en-US/search?q=http
+https://docs.python.org/3/search.html?q=list
+https://wiki.archlinux.org/title/Category:Help
+https://pypi.org/search/?q=httpx
+https://pkg.go.dev/search?q=http
+https://github.blog/category/engineering/
+
+# ── Duplicate URL variants ───────────────────────────────────────────────────
+https://plato.stanford.edu/entries/artificial-intelligence/?utm_source=twitter
+https://plato.stanford.edu/entries/artificial-intelligence/?utm_source=newsletter
+https://en.wikipedia.org/wiki/Information_retrieval?utm_source=newsletter
+https://en.wikipedia.org/wiki/Information_retrieval?utm_source=share
+
+# ── Added pages ──────────────────────────────────────────────────────────────
+# New hosts, checked for a normal HTML response and an allowed robots.txt.
+
+# Long-form and reference
+https://www.gutenberg.org/files/1342/1342-h/1342-h.htm
+https://en.wikisource.org/wiki/Frankenstein
+https://iep.utm.edu/artificial-intelligence/
+https://www.law.cornell.edu/uscode/text/17/107
+https://www.archives.gov/founding-docs/declaration-transcript
+https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm
+https://medlineplus.gov/flu.html
+https://www.nngroup.com/articles/ten-usability-heuristics/
+
+# Essays
+https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
+https://www.kalzumeus.com/2011/10/28/dont-call-yourself-a-programmer/
+https://martinfowler.com/bliki/MonolithFirst.html
+https://12factor.net/
+https://alistapart.com/article/responsive-web-design/
+
+# Docs and manuals
+https://doc.rust-lang.org/book/ch01-00-getting-started.html
+https://nodejs.org/en/learn/getting-started/introduction-to-nodejs
+https://kubernetes.io/docs/concepts/overview/
+https://www.postgresql.org/docs/current/tutorial-start.html
+https://www.sqlite.org/about.html
+https://peps.python.org/pep-0008/
+https://owasp.org/www-project-top-ten/
+https://html.spec.whatwg.org/
+https://nginx.org/en/docs/beginners_guide.html
+https://curl.se/docs/manpage.html
+https://man7.org/linux/man-pages/man1/ls.1.html
+
+https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation/
+https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html
+https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373

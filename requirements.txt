@@ -1,0 +1,13 @@
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+selectolax>=0.3.21
+trafilatura>=1.12.0
+readability-lxml>=0.8.1
+simhash>=2.1.2
+datasketch>=1.6.5
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+typer>=0.12.0
+streamlit>=1.35.0
+pytest>=8.2.0
+pytest-asyncio>=0.23.0

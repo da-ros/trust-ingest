@@ -1,0 +1,79 @@
+{
+  "total_urls": 1,
+  "successful_extractions": 1,
+  "blocked_pages": 0,
+  "duplicates_removed": 0,
+  "skipped_pages": 0,
+  "average_quality_score": 0.63,
+  "skipped_by_reason": {},
+  "results": [
+    {
+      "url": "https://demo.trustingest.test/news/municipal-ai-rules",
+      "normalized_url": "https://demo.trustingest.test/news/municipal-ai-rules",
+      "fetch": {
+        "url": "https://demo.trustingest.test/news/municipal-ai-rules",
+        "normalized_url": "https://demo.trustingest.test/news/municipal-ai-rules",
+        "status": "success",
+        "status_code": 200,
+        "blocked_reason": null,
+        "should_retry": false,
+        "headers": {},
+        "error_message": null,
+        "fetched_at": "2026-12-10T17:11:15.541419Z"
+      },
+      "classification": {
+        "url": "https://demo.trustingest.test/news/municipal-ai-rules",
+        "page_type": "news_article",
+        "is_content_page": true,
+        "confidence": 1.0,
+        "reasons": [
+          "url_contains_news_pattern",
+          "has_article_metadata",
+          "has_publish_date",
+          "has_title"
+        ]
+      },
+      "extraction": {
+        "url": "https://demo.trustingest.test/news/municipal-ai-rules",
+        "canonical_url": "https://demo.trustingest.test/news/municipal-ai-rules",
+        "title": "Harbor City Sets Procurement Rules for Municipal AI Tools",
+        "author": "Nia Okonkwo",
+        "published_date": "2026-06-01",
+        "page_type": "news_article",
+        "language": "en",
+        "main_content": "Harbor City Sets Procurement Rules for Municipal AI Tools\nHarbor City adopted purchasing rules that require vendors to document how automated tools influence permit reviews, benefits screening, and street-maintenance scheduling.\nThe clerk's office said every contract must name a city employee who can pause a system, explain a decision to a resident, and export an audit log without calling the vendor.\nNeighborhood groups asked for plain-language notices on the city website whenever a model is added to a public counter, including the data sources used to train it.\nCouncil members delayed a broader ban on automated translation at service desks after staff showed that the current pilot cut average wait times on Saturday mornings.",
+        "summary": "Harbor City Sets Procurement Rules for Municipal AI Tools\nHarbor City adopted purchasing rules that require vendors to document how automated tools influence permit reviews, benefits screening, and street-maintenance scheduling.\nThe clerk's office said every contract must name a city employee who ca...",
+        "headings": [],
+        "source_domain": "demo.trustingest.test",
+        "word_count": 114,
+        "extraction_method": "trafilatura"
+      },
+      "duplicate": {
+        "url": "https://demo.trustingest.test/news/municipal-ai-rules",
+        "is_duplicate": false,
+        "duplicate_of": null,
+        "duplicate_reason": null,
+        "content_hash": "ec1d6c10961deb7ed608b467d80049d04d0e9e2f90553b5cd2e23f38b331a560",
+        "simhash": "2468413866261282817"
+      },
+      "quality": {
+        "quality_score": 0.63,
+        "quality_reasons": [
+          "useful_page_type",
+          "has_title",
+          "has_author",
+          "has_publish_date",
+          "canonical_url_found",
+          "clean_trafilatura_extraction",
+          "not_duplicate"
+        ],
+        "quality_warnings": [
+          "short_main_text"
+        ]
+      },
+      "processed_at": "2026-12-10T17:11:15.541553Z",
+      "pipeline_status": "success",
+      "skip_reason": null
+    }
+  ]
+}
