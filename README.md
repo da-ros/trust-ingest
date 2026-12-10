@@ -159,4 +159,4 @@ Use the offline demo to check scoring or extraction. For any other host, fetch o
 
 ## License
 
-This project is intended for release under the MIT License. The tree does not yet include a `LICENSE` file or a copyright notice. Add both, under your name, before you publish.
+MIT License.
