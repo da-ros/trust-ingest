@@ -8,7 +8,7 @@ A kept page has a title, byline, date, language, and main text. A rejected page 
 
 One URL moves left to right. A crawl repeats the same path for every seed.
 
-![TrustIngest architecture. Seed URLs, the CLI, and the Streamlit dashboard enter a per-URL pipeline: normalize, fetch live or from fixtures, detect blocks, classify, extract, dedupe, and score. Results land in SQLite and JSON archives when persistence is on.](docs/architecture.webp)
+![TrustIngest architecture. Seed URLs, the CLI, and the Streamlit dashboard enter a per-URL pipeline: normalize, fetch live or from fixtures, detect blocks, classify, extract, dedupe, and score. Results land in SQLite and JSON archives when persistence is on.](docs/architecture.png)
 
 **Inputs.** A seed file, a single URL, or the local HTML fixtures. Live runs request remote sites. The offline demo is served from `examples/fixtures/` and does not use the network.
 
@@ -137,7 +137,7 @@ trust-ingest/
   trustingest/          # pipeline package; CLI lives in trustingest/cli.py
   tests/
   docs/
-    architecture.webp   # system diagram used above
+    architecture.png    # system diagram used above
   examples/
     fixtures/           # synthetic HTML, plus manifest.json
     demo_urls.txt
